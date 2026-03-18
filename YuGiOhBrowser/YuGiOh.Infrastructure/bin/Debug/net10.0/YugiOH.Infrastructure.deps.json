@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "YugiOH.Infrastructure/1.0.0": {
+        "dependencies": {
+          "YuGiOh.Domain": "1.0.0"
+        },
+        "runtime": {
+          "YugiOH.Infrastructure.dll": {}
+        }
+      },
+      "YuGiOh.Domain/1.0.0": {
+        "runtime": {
+          "YuGiOh.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "YugiOH.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "YuGiOh.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

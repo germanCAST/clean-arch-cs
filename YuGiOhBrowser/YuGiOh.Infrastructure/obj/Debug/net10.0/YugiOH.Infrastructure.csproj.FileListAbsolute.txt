@@ -1,0 +1,15 @@
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YugiOH.Infrastructure\bin\Debug\net10.0\YugiOH.Infrastructure.deps.json
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YugiOH.Infrastructure\bin\Debug\net10.0\YugiOH.Infrastructure.dll
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YugiOH.Infrastructure\bin\Debug\net10.0\YugiOH.Infrastructure.pdb
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YugiOH.Infrastructure\bin\Debug\net10.0\YuGiOh.Domain.dll
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YugiOH.Infrastructure\bin\Debug\net10.0\YuGiOh.Domain.pdb
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YugiOH.Infrastructure\obj\Debug\net10.0\YugiOH.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YugiOH.Infrastructure\obj\Debug\net10.0\YugiOH.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YugiOH.Infrastructure\obj\Debug\net10.0\YugiOH.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YugiOH.Infrastructure\obj\Debug\net10.0\YugiOH.Infrastructure.AssemblyInfo.cs
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YugiOH.Infrastructure\obj\Debug\net10.0\YugiOH.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YugiOH.Infrastructure\obj\Debug\net10.0\YugiOH.Infrastructure.dll
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YugiOH.Infrastructure\obj\Debug\net10.0\refint\YugiOH.Infrastructure.dll
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YugiOH.Infrastructure\obj\Debug\net10.0\YugiOH.Infrastructure.pdb
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YugiOH.Infrastructure\obj\Debug\net10.0\ref\YugiOH.Infrastructure.dll
+c:\Users\germa\Documents\YUGI\YuGiOhBrowser\YugiOH.Infrastructure\obj\Debug\net10.0\YugiOH.I.FB44869D.Up2Date

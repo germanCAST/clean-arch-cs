@@ -1,0 +1,8 @@
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\obj\Debug\net10.0\YuGiOhBrowser.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\obj\Debug\net10.0\YuGiOhBrowser.AssemblyInfoInputs.cache
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\obj\Debug\net10.0\YuGiOhBrowser.AssemblyInfo.cs
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\obj\Debug\net10.0\YuGiOhBrowser.csproj.CoreCompileInputs.cache
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\obj\Debug\net10.0\YuGiOhBrowser.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\obj\Debug\net10.0\YuGiOhBrowser.RazorAssemblyInfo.cache
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\obj\Debug\net10.0\YuGiOhBrowser.RazorAssemblyInfo.cs

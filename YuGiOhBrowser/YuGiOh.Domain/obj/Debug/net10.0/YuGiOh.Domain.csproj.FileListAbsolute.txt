@@ -1,0 +1,11 @@
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YuGiOh.Domain\bin\Debug\net10.0\YuGiOh.Domain.deps.json
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YuGiOh.Domain\bin\Debug\net10.0\YuGiOh.Domain.dll
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YuGiOh.Domain\bin\Debug\net10.0\YuGiOh.Domain.pdb
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YuGiOh.Domain\obj\Debug\net10.0\YuGiOh.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YuGiOh.Domain\obj\Debug\net10.0\YuGiOh.Domain.AssemblyInfoInputs.cache
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YuGiOh.Domain\obj\Debug\net10.0\YuGiOh.Domain.AssemblyInfo.cs
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YuGiOh.Domain\obj\Debug\net10.0\YuGiOh.Domain.csproj.CoreCompileInputs.cache
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YuGiOh.Domain\obj\Debug\net10.0\YuGiOh.Domain.dll
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YuGiOh.Domain\obj\Debug\net10.0\refint\YuGiOh.Domain.dll
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YuGiOh.Domain\obj\Debug\net10.0\YuGiOh.Domain.pdb
+C:\Users\germa\Documents\YUGI\YuGiOhBrowser\YuGiOh.Domain\obj\Debug\net10.0\ref\YuGiOh.Domain.dll
